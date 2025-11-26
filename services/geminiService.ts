@@ -1,7 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 
 const apiKey = process.env.API_KEY || '';
-const ai = new GoogleGenAI({ apiKey });
+const ai = new GoogleGenAI({ AIzaSyCsIGISfFUc6ZbDT4irazDi-nUiTLmuyeo });
 
 export const generateAIResponse = async (userPrompt: string, contextData: string): Promise<string> => {
   if (!apiKey) {
